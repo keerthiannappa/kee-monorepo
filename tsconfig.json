@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/kee-vault-e2e"
+    },
+    {
+      "path": "./apps/kee-vault"
+    }
+  ]
+}
